@@ -2,7 +2,7 @@
 
 **Guru PJOK · Sport Science Enthusiast · Pembuat Web App Pendidikan & Olahraga**
 
-Saya guru PJOK di SMPNP Tunas Global, Depok (S.Or). Di luar mengajar, saya membangun web app yang benar-benar dipakai di sekolah dan lapangan: asisten AI untuk administrasi guru, alat tes olahraga berbasis kamera, sampai sistem skor pertandingan real-time.
+Saya guru PJOK di SMPNP Tunas Global, Depok (S.Or). Di luar mengajar, saya membangun web app yang benar-benar dipakai di sekolah dan lapangan: tutor AI, alat tes olahraga berbasis kamera, sampai sistem skor pertandingan real-time.
 
 Semua proyek saya rancang dan uji sendiri di lapangan, lalu dibangun dengan bantuan AI (Claude).
 
@@ -13,7 +13,6 @@ Semua proyek saya rancang dan uji sendiri di lapangan, lalu dibangun dengan bant
 
 | Proyek | Deskripsi | Link |
 |---|---|---|
-| **Kantor Guru Pixel** | Agen AI bergaya pixel-art untuk membuat RPP, modul ajar, sertifikat, dan absensi | [Buka](https://pixelagentfree.tiiny.site) |
 | **REX — Tutor Bahasa Inggris** | Tutor AI dengan wajah robot ekspresif, koreksi grammar, dan mode suara | [Buka](https://rextutor.tiiny.site) |
 | **Finish Tracker** | Timer sprint berbasis kamera tanpa alat tambahan, dipakai untuk tes siswa | [Buka](https://finishtracker.tiiny.site) |
 | **Absensi Wajah** | Presensi berbasis pengenalan wajah lewat kamera | [Buka](https://faceattandancetuglo.tiiny.site) |
