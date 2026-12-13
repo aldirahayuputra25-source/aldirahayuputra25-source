@@ -19,7 +19,6 @@ Semua proyek saya rancang dan uji sendiri di lapangan, lalu dibangun dengan bant
 | **Liga Catur Siswa** | Liga catur online dengan poin dan leaderboard | [Buka](https://tuglochessleague.tiiny.site) |
 | **Skor Pencak Silat** | Pencatat skor real-time: layar utama, 5 juri, dan dewan | [Buka](https://scoring-silat.tiiny.site) |
 | **Yogaverse** | Web booking kelas yoga | [Kode](https://github.com/aldirahayuputra25-source/yogaverse) |
-| **Booking Class Web** | Halaman pemesanan kelas | [Buka](https://aldirahayuputra25-source.github.io/booking-class-web/) |
 
 ## 🛠️ Teknologi
 
