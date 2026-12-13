@@ -16,7 +16,7 @@ Semua proyek saya rancang dan uji sendiri di lapangan, lalu dibangun dengan bant
 | **REX — Tutor Bahasa Inggris** | Tutor AI dengan wajah robot ekspresif, koreksi grammar, dan mode suara | [Buka](https://rextutor.tiiny.site) |
 | **Finish Tracker** | Timer sprint berbasis kamera tanpa alat tambahan, dipakai untuk tes siswa | [Buka](https://finishtracker.tiiny.site) |
 | **Absensi Wajah** | Presensi berbasis pengenalan wajah lewat kamera | [Buka](https://faceattandancetuglo.tiiny.site) |
-| **Liga Catur Siswa** | Liga catur online dengan poin dan leaderboard | [Buka](https://tuglochessleague.tiiny.site) |
+| **Liga Catur Siswa** | Liga catur online dengan poin dan leaderboard | [Buka](https://tuglochessleague.tiiny.site) · [Kode](https://github.com/aldirahayuputra25-source/liga-catur-tunas-global) |
 | **Skor Pencak Silat** | Pencatat skor real-time: layar utama, 5 juri, dan dewan | [Buka](https://scoring-silat.tiiny.site) |
 | **Yogaverse** | Web booking kelas yoga | [Kode](https://github.com/aldirahayuputra25-source/yogaverse) |
 
