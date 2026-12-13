@@ -4,6 +4,8 @@
 
 Saya guru PJOK di SMPNP Tunas Global, Depok (S.Or). Di luar mengajar, saya membangun web app yang benar-benar dipakai di sekolah dan lapangan: asisten AI untuk administrasi guru, alat tes olahraga berbasis kamera, sampai sistem skor pertandingan real-time.
 
+Semua proyek saya rancang dan uji sendiri di lapangan, lalu dibangun dengan bantuan AI (Claude).
+
 🌐 **Portofolio:** [aldirahayuputra25-source.github.io](https://aldirahayuputra25-source.github.io)
 📧 **Kontak:** aldirahayuputra25@gmail.com
 
